@@ -1,0 +1,5 @@
+
+# secrets
+bin/github_token.txt
+*.token
+*.secret
